@@ -1,0 +1,4 @@
+Car_ID,Make,Model,Year,Price,Status
+1,Toyota,Corolla,2022,4500000,Available
+2,Honda,Civic,2023,6500000,Available
+3,Suzuki,Alto,2021,2200000,Sold
